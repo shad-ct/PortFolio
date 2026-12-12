@@ -14,7 +14,7 @@ shad-portfolio/
 └── assets/
     ├── profile.jpg, favicon.png, apple-touch-icon.png
     ├── og-image.png  ← image shown when your link is shared
-    ├── logos/        ← altezzai, tinkerhub, devdopz
+    ├── logos/        ← altezzai, iotrics, tinkerhub, devdopz
     └── projects/     ← screenshots shown on hover
 ```
 
@@ -96,8 +96,6 @@ When you add projects or change content, update `<lastmod>` in `sitemap.xml`.
 
 ## Notes
 
-- The IOTRICS logo couldn't be downloaded, so a small "I" badge is shown instead. Add
-  `assets/logos/iotrics.png` and swap `<span class="logo-letter">I</span>` in `index.html` for
-  `<img class="logo" src="assets/logos/iotrics.png" alt="" />`.
+- The IOTRICS role ran from September 2025 to July 2026; its logo is in `assets/logos/iotrics.png`.
 - Double-check these project links before publishing, they didn't look like live URLs:
   `icard-system.edu`, `aurora-journal.app`, `sagavazhvu.com`.
